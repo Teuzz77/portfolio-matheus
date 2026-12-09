@@ -7,11 +7,17 @@ function Sobre() {
       <div>
         <span className="destaque">Estudante de tecnologia</span>
         <h1>Matheus Froes</h1>
-        <p>
-          Tenho 19 anos e estudo Análise e Desenvolvimento de Sistemas no Ceuma,
-          em São Luís, onde estou completando o primeiro ano. Gosto de IA, de código
-          e de criar soluções.
-        </p>
+        <div className="max-w-xl">
+          <p>
+            Tenho 19 anos, moro em São Luís e estudo Análise e Desenvolvimento de Sistemas no Ceuma,
+            onde estou completando o primeiro ano. Também tenho curso técnico em Informática e
+            certificados do Coursera.
+          </p>
+          <p className="mt-3">
+            Gosto de IA, de código e de criar soluções. Já desenvolvi o UniFlow e o CampusNav e
+            agora estou aprendendo React.
+          </p>
+        </div>
         <ul className="infos">
           <li>São Luís - MA</li>
           <li>19 anos</li>
