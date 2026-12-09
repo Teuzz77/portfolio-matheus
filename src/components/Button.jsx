@@ -7,7 +7,7 @@ import { Link } from 'react-router-dom'
 function Button({ children, to, href, onClick, contorno = false, ativo = false, cor, icone }) {
   // border-solid é necessário porque o Tailwind está sem o preflight
   const base =
-    'inline-block cursor-pointer rounded-lg border border-solid no-underline transition hover:-translate-y-0.5 '
+    'botao-ui inline-block cursor-pointer rounded-lg border border-solid no-underline transition hover:-translate-y-0.5 '
 
   const tamanho = contorno ? 'px-4 py-2 ' : 'px-5 py-2.5 font-semibold '
 
