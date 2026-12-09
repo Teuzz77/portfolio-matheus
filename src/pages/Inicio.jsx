@@ -1,4 +1,5 @@
 import Sobre from '../components/Sobre.jsx'
+import SobreMim from '../components/SobreMim.jsx'
 import Formacao from '../components/Formacao.jsx'
 import Conhecimentos from '../components/Conhecimentos.jsx'
 import Projetos from '../components/Projetos.jsx'
@@ -9,6 +10,7 @@ function Inicio() {
   return (
     <>
       <Sobre />
+      <SobreMim />
       <Formacao />
       <Conhecimentos />
       <Projetos />
