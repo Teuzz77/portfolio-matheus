@@ -2,7 +2,7 @@ import Button from './Button.jsx'
 
 function Sobre() {
   return (
-    <section className="sobre">
+    <section id="sobre" className="sobre">
       <img src="/foto.jpg" alt="Foto de Matheus Froes" />
       <div>
         <span className="destaque">Estudante de tecnologia</span>
@@ -19,7 +19,7 @@ function Sobre() {
           <li>Técnico em Informática</li>
         </ul>
         <div className="mt-4">
-          <Button to="/projetos">Ver projetos</Button>
+          <Button href="#projetos">Ver projetos</Button>
         </div>
       </div>
     </section>

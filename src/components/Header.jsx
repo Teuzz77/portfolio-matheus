@@ -10,7 +10,7 @@ function Header() {
       <nav>
         {/* NavLink coloca a classe "active" no link da página atual */}
         <NavLink to="/" end>Início</NavLink>
-        <NavLink to="/projetos">Projetos</NavLink>
+        <NavLink to="/repositorios">Repositórios</NavLink>
         <NavLink to="/contato">Contato</NavLink>
         <button className="tema" onClick={alternarTema}>
           {tema === 'escuro' ? 'Tema claro' : 'Tema escuro'}

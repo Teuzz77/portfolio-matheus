@@ -3,7 +3,7 @@ function Card({ children, semPadding = false }) {
   return (
     <article
       className={
-        'card overflow-hidden rounded-xl border border-[var(--borda)] bg-[var(--card)] transition hover:-translate-y-1 hover:border-[var(--ouro)] hover:shadow-xl ' +
+        'card overflow-hidden rounded-xl border border-solid border-[var(--borda)] bg-[var(--card)] transition hover:-translate-y-1 hover:border-[var(--ouro)] hover:shadow-xl ' +
         (semPadding ? '' : 'p-5')
       }
     >

@@ -14,7 +14,9 @@ function Capa({ src, alt }) {
   )
 }
 
-function CardProjeto({ titulo, tipo, descricao, tecnologias, link, imagem, imagem2 }) {
+function CardProjeto({ projeto }) {
+  const { id, titulo, tipo, descricao, tecnologias, imagem, imagem2 } = projeto
+
   return (
     <Card semPadding>
       {imagem ? (
@@ -34,7 +36,8 @@ function CardProjeto({ titulo, tipo, descricao, tecnologias, link, imagem, image
             <li key={tec}>{tec}</li>
           ))}
         </ul>
-        {link && <Button href={link}>Ver projeto</Button>}
+        {/* Abre a página do projeto: /projetos/1, /projetos/2... */}
+        <Button to={'/projetos/' + id}>Ver detalhes</Button>
       </div>
     </Card>
   )

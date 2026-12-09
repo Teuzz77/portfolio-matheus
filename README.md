@@ -1,6 +1,6 @@
 # Portfólio - Matheus Froes
 
-Portfólio pessoal com apresentação, formação, conhecimentos e projetos. Tem três páginas (Início, Projetos e Contato), tema claro/escuro e lista dos meus repositórios do GitHub.
+Portfólio pessoal com apresentação, formação, conhecimentos e projetos. Tem a página Início (que rola, com todas as seções), a página de cada projeto, a lista dos meus repositórios do GitHub e a página de Contato, além de tema claro/escuro.
 
 ## Tecnologias usadas
 
@@ -37,7 +37,7 @@ Depois, abra o endereço que aparecer no terminal (normalmente http://localhost:
 
 **Qual a importância de separar as páginas (pages) dos componentes reutilizáveis (components) e da lógica de API (services) em um projeto React que está crescendo?**
 
-Quando o projeto cresce, fica difícil achar as coisas se tudo estiver misturado. Por isso cada coisa fica no seu lugar. Em pages ficam as telas inteiras. Em components ficam as peças reutilizáveis, como Button e Card, que podem ser usadas em várias telas. Em services fica o código que conversa com a API, num lugar só. Assim, se a API mudar, mexo em um arquivo só. Isso deixa o código mais organizado, mais fácil de manter, de testar e de trabalhar em equipe. Neste portfólio faço assim: as páginas Início, Projetos e Contato ficam em pages, o Header, o Button e o Card em components, a busca dos meus repositórios do GitHub em services/api.js e o tema em contexts.
+Quando o projeto cresce, fica difícil achar as coisas se tudo estiver misturado. Por isso cada coisa fica no seu lugar. Em pages ficam as telas inteiras. Em components ficam as peças reutilizáveis, como Button e Card, que podem ser usadas em várias telas. Em services fica o código que conversa com a API, num lugar só. Assim, se a API mudar, mexo em um arquivo só. Isso deixa o código mais organizado, mais fácil de manter, de testar e de trabalhar em equipe. Neste portfólio faço assim: as páginas Início, Projeto, Repositórios e Contato ficam em pages, o Header, o Button e o Card em components, a busca dos meus repositórios do GitHub em services/api.js e o tema em contexts.
 
 **Qual o impacto de ter um projeto documentado e publicado no portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?**
 

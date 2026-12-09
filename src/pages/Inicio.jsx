@@ -1,13 +1,18 @@
 import Sobre from '../components/Sobre.jsx'
 import Formacao from '../components/Formacao.jsx'
 import Conhecimentos from '../components/Conhecimentos.jsx'
+import Projetos from '../components/Projetos.jsx'
+import Contato from '../components/Contato.jsx'
 
+// Página única que rola, como no site original
 function Inicio() {
   return (
     <>
       <Sobre />
       <Formacao />
       <Conhecimentos />
+      <Projetos />
+      <Contato />
     </>
   )
 }

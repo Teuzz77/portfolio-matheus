@@ -1,12 +1,7 @@
-import Button from '../components/Button.jsx'
+import Contato from '../components/Contato.jsx'
 
-function Contato() {
-  return (
-    <section>
-      <h2>Contato</h2>
-      <Button href="https://github.com/Teuzz77">GitHub</Button>
-    </section>
-  )
+function PaginaContato() {
+  return <Contato />
 }
 
-export default Contato
+export default PaginaContato
