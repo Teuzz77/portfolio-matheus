@@ -1,4 +1,4 @@
-# Portfólio - Matheus Froes
+# Portfólio - Matheus Froes Martins
 
 Portfólio pessoal com apresentação, formação, conhecimentos e projetos. Tem a página Início (que rola, com todas as seções), a página de cada projeto, a lista dos meus repositórios do GitHub e a página de Contato, além de tema claro/escuro.
 

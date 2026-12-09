@@ -29,7 +29,7 @@ function Repositorios() {
           <Card key={repo.id}>
             <span>{repo.language || 'Sem linguagem'}</span>
             <h3>{repo.name}</h3>
-            <p>{repo.description || 'Sem descrição.'}</p>
+            {repo.description && <p>{repo.description}</p>}
             <div className="mt-3">
               <Button href={repo.html_url}>Ver no GitHub</Button>
             </div>

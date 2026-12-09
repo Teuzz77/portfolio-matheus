@@ -6,7 +6,7 @@ function Header() {
 
   return (
     <header className="topo">
-      <strong>Matheus Froes</strong>
+      <strong>Matheus Froes Martins</strong>
       <nav>
         {/* NavLink coloca a classe "active" no link da página atual */}
         <NavLink to="/" end>Início</NavLink>
