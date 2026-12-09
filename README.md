@@ -33,6 +33,10 @@ Depois, abra o endereço que aparecer no terminal (normalmente http://localhost:
 ![Mobile 2](prints/mobile2.jpg)
 ![Mobile 3](prints/mobile3.jpg)
 
+## Link do GitHub
+
+https://github.com/Teuzz77/portfolio-matheus
+
 ## Link do deploy
 
 https://portfolio-matheus-rose.vercel.app
