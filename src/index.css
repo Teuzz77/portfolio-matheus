@@ -96,3 +96,11 @@ section { animation: subir 0.7s ease both; }
 @keyframes subir { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
 a { color: var(--ouro); }
 .topo nav a { color: var(--texto); }
+
+/* Celular (menos de 640px): Header compacto e sem ficar fixo no topo */
+@media (max-width: 639px) {
+  .topo { position: static; padding: 10px 16px; gap: 4px; }
+  .topo strong { width: 100%; }
+  .topo nav { flex-wrap: nowrap; align-items: center; gap: 12px; font-size: 0.875rem; }
+  .tema { padding: 2px 8px; }
+}

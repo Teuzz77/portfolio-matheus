@@ -12,8 +12,10 @@ function Header() {
         <NavLink to="/" end>Início</NavLink>
         <NavLink to="/repositorios">Repositórios</NavLink>
         <NavLink to="/contato">Contato</NavLink>
-        <button className="tema" onClick={alternarTema}>
-          {tema === 'escuro' ? 'Tema claro' : 'Tema escuro'}
+        <button className="tema" onClick={alternarTema} aria-label="Alternar tema">
+          {/* No celular mostra só o ícone; no computador mostra o texto */}
+          <span className="sm:hidden">{tema === 'escuro' ? '☀️' : '🌙'}</span>
+          <span className="hidden sm:inline">{tema === 'escuro' ? 'Tema claro' : 'Tema escuro'}</span>
         </button>
       </nav>
     </header>
