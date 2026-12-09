@@ -1,5 +1,5 @@
-// Repositórios que começam com este texto não aparecem na lista
-const PREFIXO_ESCONDIDO = 'entregavel'
+// Só estes repositórios aparecem na lista
+const permitidos = ['portfolio-matheus', 'campusnav', 'app-cicd', 'devops-lab']
 
 // Busca os repositórios do GitHub na API pública
 export async function buscarRepositorios() {
@@ -12,11 +12,6 @@ export async function buscarRepositorios() {
 
   const repos = await resposta.json()
 
-  // filter: fica só com os repositórios que NÃO são fork e cujo nome NÃO começa com "entregavel"
-  const filtrados = repos.filter(
-    (repo) => !repo.fork && !repo.name.toLowerCase().startsWith(PREFIXO_ESCONDIDO)
-  )
-
-  // slice: pega só os 6 primeiros
-  return filtrados.slice(0, 6)
+  // filter: fica só com os repositórios cujo nome está na lista "permitidos"
+  return repos.filter((repo) => permitidos.includes(repo.name.toLowerCase()))
 }
