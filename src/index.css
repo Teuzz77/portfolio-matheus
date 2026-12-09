@@ -3,8 +3,8 @@
 @import "tailwindcss/theme.css" layer(theme);
 @import "tailwindcss/utilities.css" layer(utilities);
 
-.escuro { --fundo:#121212; --card:#1c1c1c; --texto:#ededed; --suave:#a3a3a3; --ouro:#d4af37; --ouro-rgb:212,175,55; --borda:#2c2c2c; --topo:rgba(18,18,18,0.85); --linha:rgba(255,255,255,0.025); }
-.claro  { --fundo:#f6f4ee; --card:#ffffff; --texto:#1a1a1a; --suave:#5f5f5f; --ouro:#9a7a12; --ouro-rgb:154,122,18; --borda:#ddd8c8; --topo:rgba(246,244,238,0.85); --linha:rgba(0,0,0,0.04); }
+.escuro { --tag:#2a2a2a; --fundo:#121212; --card:#1c1c1c; --texto:#ededed; --suave:#a3a3a3; --ouro:#d4af37; --ouro-rgb:212,175,55; --borda:#2c2c2c; --topo:rgba(18,18,18,0.85); --linha:rgba(255,255,255,0.025); }
+.claro  { --tag:#e8e6df; --fundo:#f6f4ee; --card:#ffffff; --texto:#1a1a1a; --suave:#5f5f5f; --ouro:#9a7a12; --ouro-rgb:154,122,18; --borda:#ddd8c8; --topo:rgba(246,244,238,0.85); --linha:rgba(0,0,0,0.04); }
 #root > div { min-height: 100vh; background-color: var(--fundo); color: var(--texto); background-image: radial-gradient(circle at 85% 0%, rgba(var(--ouro-rgb), 0.14), transparent 40%), radial-gradient(circle at 0% 55%, rgba(var(--ouro-rgb), 0.07), transparent 40%), linear-gradient(var(--linha) 1px, transparent 1px), linear-gradient(90deg, var(--linha) 1px, transparent 1px); background-size: auto, auto, 40px 40px, 40px 40px; background-attachment: fixed; transition: background-color 0.3s, color 0.3s; }
 /* O reset fica na camada "base" para as classes do Tailwind (p-5, mt-4...) valerem */
 @layer base {
@@ -28,7 +28,7 @@ h2 { margin-bottom: 20px; }
 .sobre h1 { font-size: 2.4rem; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
-.tags li { padding: 6px 14px; background: var(--card); border-radius: 20px; }
+.tags li { padding: 6px 14px; background: var(--tag); border-radius: 20px; }
 
 .filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
 
@@ -89,7 +89,8 @@ footer { border-top: 1px solid var(--borda); margin-top: 24px; }
 .banner { height: 90px; display: flex; align-items: center; justify-content: center; font-size: 2.6rem; font-weight: 700; color: var(--ouro); background: linear-gradient(135deg, rgba(var(--ouro-rgb), 0.25), rgba(var(--ouro-rgb), 0.03)); border-bottom: 1px solid var(--borda); }
 .conteudo { padding: 18px 20px 20px; }
 .tecnologias { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 12px 0; }
-.tecnologias li { font-size: 0.75rem; padding: 2px 10px; border-radius: 12px; background: rgba(var(--ouro-rgb), 0.12); color: var(--ouro); }
+.tecnologias li { font-size: 0.75rem; padding: 2px 10px; border-radius: 12px; background: var(--tag); color: var(--texto); border: 1px solid transparent; transition: border-color 0.2s, color 0.2s; }
+.tecnologias li:hover { border-color: var(--ouro); color: var(--ouro); }
 
 section { animation: subir 0.7s ease both; }
 @keyframes subir { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: none; } }
