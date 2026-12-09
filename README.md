@@ -19,15 +19,19 @@ npm run dev
 
 Depois, abra o endereço que aparecer no terminal (normalmente http://localhost:5173).
 
-## Prints
+## Capturas de tela
 
 ### Desktop
 
-<!-- Adicionar print da versão desktop -->
+![Desktop 1](prints/desktop1.png)
+![Desktop 2](prints/desktop2.png)
+![Desktop 3](prints/desktop3.png)
 
 ### Mobile
 
-<!-- Adicionar print da versão mobile -->
+![Mobile 1](prints/mobile.jpg)
+![Mobile 2](prints/mobile2.jpg)
+![Mobile 3](prints/mobile3.jpg)
 
 ## Link do deploy
 
