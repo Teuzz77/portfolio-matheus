@@ -31,7 +31,7 @@ Depois, abra o endereço que aparecer no terminal (normalmente http://localhost:
 
 ## Link do deploy
 
-<!-- Adicionar o link do deploy -->
+https://portfolio-matheus-rose.vercel.app
 
 ## Reflexão
 
