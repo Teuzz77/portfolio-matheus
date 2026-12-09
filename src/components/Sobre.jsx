@@ -1,6 +1,8 @@
+import Button from './Button.jsx'
+
 function Sobre() {
   return (
-    <section id="sobre" className="sobre">
+    <section className="sobre">
       <img src="/foto.jpg" alt="Foto de Matheus Froes" />
       <div>
         <span className="destaque">Estudante de tecnologia</span>
@@ -16,9 +18,9 @@ function Sobre() {
           <li>Cursando ADS</li>
           <li>Técnico em Informática</li>
         </ul>
-        <a className="botao" href="#projetos">
-          Ver projetos
-        </a>
+        <div className="mt-4">
+          <Button to="/projetos">Ver projetos</Button>
+        </div>
       </div>
     </section>
   )

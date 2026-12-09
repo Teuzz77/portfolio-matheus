@@ -1,3 +1,7 @@
+/* Tailwind v4: só theme e utilities (sem preflight, para não mexer no visual) */
+@import "tailwindcss/theme.css" layer(theme);
+@import "tailwindcss/utilities.css" layer(utilities);
+
 .escuro { --fundo:#121212; --card:#1c1c1c; --texto:#ededed; --suave:#a3a3a3; --ouro:#d4af37; --ouro-rgb:212,175,55; --borda:#2c2c2c; --topo:rgba(18,18,18,0.85); --linha:rgba(255,255,255,0.025); }
 .claro  { --fundo:#f6f4ee; --card:#ffffff; --texto:#1a1a1a; --suave:#5f5f5f; --ouro:#9a7a12; --ouro-rgb:154,122,18; --borda:#ddd8c8; --topo:rgba(246,244,238,0.85); --linha:rgba(0,0,0,0.04); }
 #root > div { min-height: 100vh; background-color: var(--fundo); color: var(--texto); background-image: radial-gradient(circle at 85% 0%, rgba(var(--ouro-rgb), 0.14), transparent 40%), radial-gradient(circle at 0% 55%, rgba(var(--ouro-rgb), 0.07), transparent 40%), linear-gradient(var(--linha) 1px, transparent 1px), linear-gradient(90deg, var(--linha) 1px, transparent 1px); background-size: auto, auto, 40px 40px, 40px 40px; background-attachment: fixed; transition: background-color 0.3s, color 0.3s; }
@@ -18,17 +22,13 @@ h2 { margin-bottom: 20px; }
 .sobre div { flex: 1; min-width: 250px; }
 .sobre img { width: 200px; height: 200px; border-radius: 50%; object-fit: cover; border: 4px solid var(--ouro); }
 .sobre h1 { font-size: 2.4rem; }
-.botao { display: inline-block; margin-top: 16px; padding: 10px 20px; background: var(--ouro); color: #121212; font-weight: 600; border-radius: 8px; text-decoration: none; }
 
 .tags { display: flex; flex-wrap: wrap; gap: 10px; list-style: none; }
 .tags li { padding: 6px 14px; background: var(--card); border-radius: 20px; }
 
-.filtros { display: flex; gap: 8px; margin-bottom: 20px; }
-.filtros button { padding: 8px 16px; background: transparent; color: var(--texto); border: 1px solid var(--borda); border-radius: 8px; cursor: pointer; }
-.filtros button.ativo { background: var(--ouro); border-color: var(--ouro); color: #121212; }
+.filtros { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 20px; }
 
 .grade { display: grid; grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); gap: 16px; }
-.card { background: var(--card); padding: 20px; border-radius: 12px; }
 .card span { font-size: 0.8rem; color: var(--suave); }
 
 footer { text-align: center; padding: 24px; color: var(--suave); }
@@ -36,7 +36,6 @@ footer { text-align: center; padding: 24px; color: var(--suave); }
 h2 { color: var(--ouro); }
 .destaque { color: var(--ouro); font-size: 0.85rem; letter-spacing: 2px; text-transform: uppercase; }
 .subtitulo { margin-top: 40px; }
-.card { border: 1px solid var(--borda); }
 section { padding: 40px 0; }
 
 /* ---- Visual extra (só CSS) ---- */
@@ -61,24 +60,18 @@ body {
   backdrop-filter: blur(8px);
   border-bottom: 1px solid var(--borda);
 }
-.topo nav a:hover { color: var(--ouro); }
+.topo nav a:hover, .topo nav a.active { color: var(--ouro); }
 
 h2 { display: flex; align-items: center; gap: 12px; }
 h2::after { content: ''; flex: 1; height: 1px; background: linear-gradient(90deg, var(--borda), transparent); }
 
 .sobre img { box-shadow: 0 0 40px rgba(var(--ouro-rgb), 0.25); }
 
-.card { transition: transform 0.2s, border-color 0.2s, box-shadow 0.2s; }
-.card:hover { transform: translateY(-4px); border-color: var(--ouro); box-shadow: 0 8px 24px rgba(0, 0, 0, 0.4); }
 
 .tags li { border: 1px solid var(--borda); transition: border-color 0.2s, color 0.2s; }
 .tags li:hover { border-color: var(--ouro); color: var(--ouro); }
 
-.botao { transition: transform 0.2s, box-shadow 0.2s; }
-.botao:hover { transform: translateY(-2px); box-shadow: 0 6px 18px rgba(var(--ouro-rgb), 0.35); }
 
-.filtros button { transition: border-color 0.2s; }
-.filtros button:hover { border-color: var(--ouro); }
 
 footer { border-top: 1px solid var(--borda); margin-top: 24px; }
 
@@ -89,7 +82,6 @@ footer { border-top: 1px solid var(--borda); margin-top: 24px; }
 .infos li { font-size: 0.85rem; padding: 4px 12px; border: 1px solid var(--borda); border-radius: 20px; color: var(--suave); }
 .sobre h1 { font-size: 3rem; line-height: 1.1; margin: 6px 0 10px; }
 
-.projeto { padding: 0; overflow: hidden; display: flex; flex-direction: column; }
 .banner { height: 90px; display: flex; align-items: center; justify-content: center; font-size: 2.6rem; font-weight: 700; color: var(--ouro); background: linear-gradient(135deg, rgba(var(--ouro-rgb), 0.25), rgba(var(--ouro-rgb), 0.03)); border-bottom: 1px solid var(--borda); }
 .conteudo { padding: 18px 20px 20px; }
 .tecnologias { display: flex; flex-wrap: wrap; gap: 6px; list-style: none; margin: 12px 0; }

@@ -1,13 +1,17 @@
-function Header({ tema, alternarTema }) {
+import { NavLink } from 'react-router-dom'
+import { useTheme } from '../hooks/useTheme.js'
+
+function Header() {
+  const { tema, alternarTema } = useTheme()
+
   return (
     <header className="topo">
       <strong>Matheus Froes</strong>
       <nav>
-        <a href="#sobre">Sobre</a>
-        <a href="#formacao">Formação</a>
-        <a href="#conhecimentos">Conhecimentos</a>
-        <a href="#projetos">Projetos</a>
-        <a href="#contato">Contato</a>
+        {/* NavLink coloca a classe "active" no link da página atual */}
+        <NavLink to="/" end>Início</NavLink>
+        <NavLink to="/projetos">Projetos</NavLink>
+        <NavLink to="/contato">Contato</NavLink>
         <button className="tema" onClick={alternarTema}>
           {tema === 'escuro' ? 'Tema claro' : 'Tema escuro'}
         </button>

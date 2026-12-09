@@ -1,11 +1,13 @@
-# Portfólio Matheus
+# Portfólio - Matheus Froes
 
-Portfólio pessoal desenvolvido para apresentar meus projetos, habilidades e formas de contato.
+Portfólio pessoal com apresentação, formação, conhecimentos e projetos. Tem três páginas (Início, Projetos e Contato), tema claro/escuro e lista dos meus repositórios do GitHub.
 
 ## Tecnologias usadas
 
 - React
 - Vite
+- React Router
+- Tailwind CSS
 - CSS
 
 ## Como rodar localmente
@@ -31,12 +33,12 @@ Depois, abra o endereço que aparecer no terminal (normalmente http://localhost:
 
 <!-- Adicionar o link do deploy -->
 
-## Perguntas e respostas
+## Reflexão
 
 **Qual a importância de separar as páginas (pages) dos componentes reutilizáveis (components) e da lógica de API (services) em um projeto React que está crescendo?**
 
-Quando o projeto cresce, misturar tudo no mesmo lugar vira bagunça. Separando, cada pasta tem uma função clara: as pages montam as telas, os components são peças que posso reaproveitar em vários lugares e os services cuidam das chamadas de API. Assim fica mais fácil achar o código, corrigir erros, testar e trabalhar em equipe. Se a API mudar, eu mexo só nos services e não preciso mexer nas telas.
+Quando o projeto cresce, fica difícil achar as coisas se tudo estiver misturado. Por isso cada coisa fica no seu lugar. Em pages ficam as telas inteiras. Em components ficam as peças reutilizáveis, como Button e Card, que podem ser usadas em várias telas. Em services fica o código que conversa com a API, num lugar só. Assim, se a API mudar, mexo em um arquivo só. Isso deixa o código mais organizado, mais fácil de manter, de testar e de trabalhar em equipe. Neste portfólio faço assim: as páginas Início, Projetos e Contato ficam em pages, o Header, o Button e o Card em components, a busca dos meus repositórios do GitHub em services/api.js e o tema em contexts.
 
 **Qual o impacto de ter um projeto documentado e publicado no portfólio como desenvolvedor? Por que o README é a primeira coisa que um recrutador lê?**
 
-Um projeto publicado e documentado mostra que eu sei terminar o que começo e explicar o que fiz, e não só programar. Isso passa profissionalismo e organização. O README é a primeira coisa que o recrutador vê ao abrir o repositório, e ele geralmente tem pouco tempo. Se o README for claro, com descrição, tecnologias e como rodar, ele entende rápido o projeto e tem uma boa primeira impressão. Se não tiver, muitas vezes ele nem olha o código.
+Um projeto publicado e documentado mostra que sei terminar o que começo e que consigo explicar o meu trabalho. O recrutador vê o código de verdade, e não só o que eu digo no currículo. O README é a primeira coisa que aparece quando alguém abre o repositório. Em poucos segundos ele mostra o que o projeto faz, quais tecnologias usa e como rodar. Se o README for ruim ou não existir, muita gente nem abre o código.
