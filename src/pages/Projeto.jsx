@@ -23,21 +23,19 @@ function Projeto() {
       <span className="destaque">{projeto.tipo}</span>
       <h2>{projeto.titulo}</h2>
 
-      {projeto.imagem && (
-        <img
-          src={projeto.imagem}
-          alt={'Imagem do projeto ' + projeto.titulo}
-          className="mb-5 block w-full rounded-xl"
-          onError={(e) => (e.target.style.display = 'none')}
-        />
-      )}
-      {projeto.imagem2 && (
-        <img
-          src={projeto.imagem2}
-          alt={'Segunda imagem do projeto ' + projeto.titulo}
-          className="mb-5 block w-full rounded-xl"
-          onError={(e) => (e.target.style.display = 'none')}
-        />
+      {/* Todas as imagens, inteiras (object-contain), uma embaixo da outra */}
+      {projeto.imagens && (
+        <div className="mb-5 flex flex-col gap-4">
+          {projeto.imagens.map((src) => (
+            <img
+              key={src}
+              src={src}
+              alt={'Imagem do projeto ' + projeto.titulo}
+              className="block w-full max-w-3xl rounded-xl object-contain"
+              onError={(e) => (e.target.style.display = 'none')}
+            />
+          ))}
+        </div>
       )}
 
       <p>{projeto.descricao}</p>

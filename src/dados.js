@@ -15,7 +15,7 @@ export const projetos = [
     descricao:
       'Sistema web com IA que monta o cronograma semanal do universitário. A pessoa informa compromissos, provas e preferências, a IA gera a semana e o calendário pode ser editado na mão ou por chat, inclusive por voz. Feito para o Sebrae, como projeto da faculdade.',
     tecnologias: ['Node.js', 'Express', 'JavaScript', 'IA Gemini'],
-    imagem: '/projetos/uniflow.png',
+    imagens: ['/projetos/uniflow.png'],
   },
   {
     id: 2,
@@ -25,8 +25,7 @@ export const projetos = [
       'Protótipo web que ajuda calouros e visitantes a se localizar no campus Renascença. Usa fotos reais dos setores e um mapa em formato de fluxograma. Fiz a prototipação do projeto.',
     tecnologias: ['GitHub Pages', 'Fotos reais', 'Mapa em fluxograma'],
     link: 'https://teuzz77.github.io/campusnav',
-    imagem: '/projetos/manual.png',
-    imagem2: '/projetos/manual2.jpeg',
+    imagens: ['/projetos/manual.png', '/projetos/manual2.jpeg'],
   },
   {
     id: 3,

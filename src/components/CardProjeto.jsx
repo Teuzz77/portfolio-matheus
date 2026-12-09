@@ -1,29 +1,26 @@
 import Card from './Card.jsx'
 import Button from './Button.jsx'
 
-// Se o projeto tiver imagem, mostra a imagem. Se não, mostra a letra dourada.
+// No card aparece só a PRIMEIRA imagem, numa área de proporção fixa (16:9).
 // onError esconde a imagem caso o arquivo não exista.
 function Capa({ src, alt }) {
   return (
     <img
       src={src}
       alt={alt}
-      className="block h-40 w-full object-cover"
+      className="block aspect-video w-full object-cover object-top"
       onError={(e) => (e.target.style.display = 'none')}
     />
   )
 }
 
 function CardProjeto({ projeto }) {
-  const { id, titulo, tipo, descricao, tecnologias, imagem, imagem2 } = projeto
+  const { id, titulo, tipo, descricao, tecnologias, imagens } = projeto
 
   return (
     <Card semPadding>
-      {imagem ? (
-        <>
-          <Capa src={imagem} alt={'Imagem do projeto ' + titulo} />
-          {imagem2 && <Capa src={imagem2} alt={'Segunda imagem do projeto ' + titulo} />}
-        </>
+      {imagens && imagens.length > 0 ? (
+        <Capa src={imagens[0]} alt={'Imagem do projeto ' + titulo} />
       ) : (
         <div className="banner">{titulo.charAt(0)}</div>
       )}
@@ -37,7 +34,9 @@ function CardProjeto({ projeto }) {
           ))}
         </ul>
         {/* Abre a página do projeto: /projetos/1, /projetos/2... */}
-        <Button to={'/projetos/' + id}>Ver detalhes</Button>
+        <div className="mt-4">
+          <Button to={'/projetos/' + id}>Ver detalhes</Button>
+        </div>
       </div>
     </Card>
   )
